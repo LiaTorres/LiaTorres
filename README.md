@@ -1,4 +1,4 @@
-# Hi, I'm Lía 👋
+# Hi, I'm Lia 👋
 
 Full Stack Developer with a background in Accounting, combining analytical thinking and attention to detail with experience building and improving web applications.
 
