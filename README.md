@@ -10,18 +10,11 @@ Full Stack Developer with a background in Accounting, combining analytical think
 
 ## 💡 About Me
 
-+2 years of experience working across frontend and backend development, UI/UX, testing, debugging, and process improvements.
++2 years of experience working across frontend and backend development, UI/UX design and improvements, testing and quality assurance, and process optimization.
 
 I enjoy identifying opportunities for improvement and building efficient, maintainable, and user-focused solutions that enhance the overall user experience.
 
 My background in Accounting has helped me develop a strong analytical mindset, adaptability, and a structured approach to problem-solving.
-
-## 📂 Interests
-
-* Full Stack Development
-* UI/UX Design & Improvements
-* Testing & Quality Assurance
-* Process Optimization
 
 ## 📫 Connect With Me
 
